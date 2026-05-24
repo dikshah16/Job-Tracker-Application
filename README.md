@@ -101,7 +101,7 @@ Before running the project, install:
 # 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Job-Tracker-Application.git
+git clone https://github.com/dikshah16/Job-Tracker-Application.git
 ```
 
 ```bash
